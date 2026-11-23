@@ -1,0 +1,24 @@
+
+# Entorno virtual
+.venv/
+
+# Variables de entorno y credenciales
+.env
+.cache/
+.cache-*
+
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Archivos locales y música
+data/
+*.mp3
+*.m4a
+*.flac
+*.wav
+
+# Configuración del editor
+.vscode/
+.idea/
